@@ -1,0 +1,4 @@
+config BR2_PACKAGE_CAN_MONITOR
+	bool "can-monitor"
+	help
+	  Surveille le bus CAN et journalise les defauts.

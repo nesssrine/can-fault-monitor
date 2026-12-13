@@ -1,0 +1,14 @@
+#!/bin/sh
+
+case "$1" in
+start)
+	ip link add dev vcan0 type vcan
+	ip link set up vcan0
+	start-stop-daemon -S -b -m -p /var/run/can_monitor.pid -x /usr/bin/can_monitor -- vcan0
+	echo "can_monitor demarre"
+	;;
+stop)
+	start-stop-daemon -K -p /var/run/can_monitor.pid
+	echo "can_monitor arrete"
+	;;
+esac

@@ -1,0 +1,1 @@
+source "$BR2_EXTERNAL_CAN_MONITOR_PATH/package/can-monitor/Config.in"
